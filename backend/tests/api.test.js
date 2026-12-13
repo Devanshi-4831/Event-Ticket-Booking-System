@@ -63,7 +63,7 @@ test('Full Event Ticket Booking API flow & business rules', async (t) => {
   const userToken = regUser.data.token;
 
   // Create admin directly in DB & login
-  const User = (await import('../src/models/User.js')).default;
+  const User = (await import('../src/modules/users/user.model.js')).default;
   await User.create({
     name: 'Test Admin',
     email: 'admin@test.com',

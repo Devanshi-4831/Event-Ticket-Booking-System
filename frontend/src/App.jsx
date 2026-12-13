@@ -1,14 +1,11 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter } from 'react-router-dom';
 import { BookingProvider } from './context/BookingContext';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import Toast from './components/Toast';
-import AuthModal from './components/AuthModal';
-import AmbientBackdrop from './components/AmbientBackdrop';
-import HomePage from './pages/HomePage';
-import EventsPage from './pages/EventsPage';
-import EventDetailsPage from './pages/EventDetailsPage';
-import MyTicketsPage from './pages/MyTicketsPage';
+import Navbar from './components/layout/Navbar';
+import Footer from './components/layout/Footer';
+import Toast from './components/common/Toast';
+import AuthModal from './features/auth/components/AuthModal';
+import AmbientBackdrop from './components/layout/AmbientBackdrop';
+import AppRoutes from './routes/AppRoutes';
 
 export default function App() {
   return (
@@ -18,13 +15,7 @@ export default function App() {
           <AmbientBackdrop />
           <Navbar />
           <main className="main-content">
-            <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/events" element={<EventsPage />} />
-              <Route path="/events/:id" element={<EventDetailsPage />} />
-              <Route path="/tickets" element={<MyTicketsPage />} />
-              <Route path="*" element={<HomePage />} />
-            </Routes>
+            <AppRoutes />
           </main>
           <Footer />
           <Toast />

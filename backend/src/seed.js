@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import mongoose from 'mongoose';
-import User from './models/User.js';
-import Event from './models/Event.js';
+import User from './modules/users/user.model.js';
+import Event from './modules/events/event.model.js';
 
 const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/showspot';
 
