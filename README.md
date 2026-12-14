@@ -127,11 +127,27 @@ ok 5 - Events API: CRUD, unique eventCode, search filters, upcoming-only & add-s
 
 ## Screenshots
 
-> Add your application screenshots in `docs/screenshots/` (for example `home.png`, `events.png`, `tickets.png`, and `admin-dashboard.png`) and reference them below:
-> - **Home & Hero Carousel** — `docs/screenshots/home.png`
-> - **All Events & Search Filters** — `docs/screenshots/events.png`
-> - **My Tickets & Digital Pass PDF** — `docs/screenshots/tickets.png`
-> - **Admin Dashboard & Event Management** — `docs/screenshots/admin-dashboard.png`
+### User Application (`frontend/`)
+- **Home Page & Hero Carousel**  
+  ![Home Page](./docs/screenshots/01-home-page.jpg)
+- **All Events & Search Filters**  
+  ![All Events](./docs/screenshots/02-all-events.jpg)
+- **Protected My Tickets Gate (Login / Register Prompt)**  
+  ![My Tickets Auth Gate](./docs/screenshots/03-my-tickets-auth-gate.jpg)
+- **My Tickets, QR Pass & Cancellation**  
+  ![My Tickets Passes](./docs/screenshots/04-my-tickets-passes.jpg)
+
+### Admin Panel (`admin/`)
+- **Admin Dashboard**  
+  ![Admin Dashboard](./docs/screenshots/05-admin-dashboard.jpg)
+- **Event Management & Seats**  
+  ![Admin Events and Seats](./docs/screenshots/06-admin-events-seats.jpg)
+- **Customer Bookings**  
+  ![Admin Bookings](./docs/screenshots/07-admin-bookings.jpg)
+- **Event Details & Attendees**  
+  ![Admin Event Details](./docs/screenshots/08-admin-event-details.jpg)
+- **Registered User Details & Bookings**  
+  ![Admin User Details](./docs/screenshots/09-admin-user-details.jpg)
 
 ---
 
